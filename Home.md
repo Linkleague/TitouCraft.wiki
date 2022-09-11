@@ -30,22 +30,17 @@ Create (by simibubi)
 
 Citadel (by sbom_xela)
 
-Rare Ice (Forge/Fabric)
-by shedaniel
+Rare Ice (Forge/Fabric) (by shedaniel)
 
-Structure Gel API
-by moddinglegacy
+Structure Gel API (by moddinglegacy)
 
-GeckoLib
-by thanosgecko
+GeckoLib (by thanosgecko)
 
 Untamed Wilds (by raytrace82)
 
-Dungeons Enhanced
-by valarauko9
+Dungeons Enhanced (by valarauko9)
 
 Flywheel (by jozufozu)
 
 Immersive Armor [Fabric/Forge] (by conczin)
 
-Translated with www.DeepL.com/Translator (free version)
