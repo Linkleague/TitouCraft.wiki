@@ -36,8 +36,6 @@ Structure Gel API (by moddinglegacy)
 
 GeckoLib (by thanosgecko)
 
-Untamed Wilds (by raytrace82)
-
 Dungeons Enhanced (by valarauko9)
 
 Flywheel (by jozufozu)
